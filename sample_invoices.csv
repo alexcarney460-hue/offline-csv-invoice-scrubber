@@ -1,0 +1,5 @@
+﻿invoice_id,client_email,issue_date,amount_usd,status
+INV-1041,"  BILLING@ACME.IO ",12/01/2026,"$1,250.00",paid
+INV-1042,ap@northwind.example,12/04/2026,"$1,842.50",pending
+INV-1042,AP@NORTHWIND.EXAMPLE,2026/12/04,"$1,842.50",pending
+INV-1043,ops@harbor.example,12/06/2026,"$1,492.50",pending
